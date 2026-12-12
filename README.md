@@ -42,14 +42,18 @@ A React application that allows users to capture or upload an image of an object
 
 ---
 
-## 📊 GitHub Contributions
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img
-    src="./profile-3d-contrib/profile-night-view.svg"
-    width="100%"
-    alt="3D GitHub Contribution Graph"
-  />
+
+  <img src="https://github-readme-stats.vercel.app/api?username=mohamedarouhi13-cyber&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats"/>
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedarouhi13-cyber&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
+
+  <br/>
+
+  <img src="https://streak-stats.demolab.com?user=mohamedarouhi13-cyber&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
+
 </div>
 ---
 
@@ -63,12 +67,14 @@ A React application that allows users to capture or upload an image of an object
 
 ---
 
-## 🌌 3D Contribution Graph
+## 📊 GitHub Contributions
 
 <div align="center">
-
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph"/>
-
+  <img
+    src="./profile-3d-contrib/profile-night-view.svg"
+    width="100%"
+    alt="3D GitHub Contribution Graph"
+  />
 </div>
 
 ---
