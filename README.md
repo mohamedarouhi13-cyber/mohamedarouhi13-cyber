@@ -1,126 +1,103 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,50:1261A0,100:38BDF8&text=MOHAMED%20AROUHI&fontColor=FFFFFF&fontSize=50&animation=twinkling](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:020617,50:1261A0,100:38BDF8\&text=MOHAMED%20AROUHI\&fontColor=FFFFFF\&fontSize=50\&animation=twinkling)" width="100%" />
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=700&color=38BDF8&center=true&vCenter=true&width=750&height=55&lines=FULL+STACK+WEB+DEVELOPER;REACT+%7C+PHP+%7C+LARAVEL;BUILDING+REAL+WORLD+PROJECTS;CODE.+LEARN.+BUILD.+REPEAT](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=22\&duration=2500\&pause=700\&color=38BDF8\&center=true\&vCenter=true\&width=750\&height=55\&lines=FULL+STACK+WEB+DEVELOPER;REACT+%7C+PHP+%7C+LARAVEL;BUILDING+REAL+WORLD+PROJECTS;CODE.+LEARN.+BUILD.+REPEAT)." />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,50:1261A0,100:38BDF8&text=MOHAMED%20AROUHI&fontColor=FFFFFF&fontSize=45&fontAlignY=45&desc=Web%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=65&animation=fadeIn" width="100%" alt="Mohamed Arouhi Banner"/>
 
-\<p> \<a href="[https://www.linkedin.com/in/mohamed-arouhi-363072408/](https://www.linkedin.com/in/mohamed-arouhi-363072408/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>\</a> \<a href="[https://github.com/mohamedarouhi13-cyber](https://github.com/mohamedarouhi13-cyber)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/>\</a> \</p>
+  <h2>Hi there, I'm Mohamed Arouhi 👋</h2>
+  <p>Passionate about building modern websites and learning new technologies.</p>
 
-📍 Casablanca, Morocco
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;React.js+%7C+Laravel+Developer;Always+Learning+New+Technologies" alt="Typing SVG"/>
 
-\</div>
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Mohamed Arouhi**, a Digital Development student at **OFPPT – ISTA Roches Noires**.
-
-- 🎓 Specialized Technician in Digital Development — 2nd Year.
-- 💻 Focused on Full Stack Web Development.
-- ⚛️ Working with React.js, JavaScript, PHP and Laravel.
-- 🚀 Building practical web applications.
-- 🌱 Continuously improving my development skills.
-- 🎯 Looking for a Full Stack Development Internship.
+- 🎓 Technicien Spécialisé en Développement Digital – OFPPT.
+- 💻 Interested in Full Stack Web Development.
+- 🌱 Currently improving my skills in React.js, Laravel and APIs.
+- 🚀 Building personal projects and exploring new technologies.
+- 🎯 My goal is to become a skilled and versatile developer.
 
 ---
 
-## ⚡ Tech Stack
+## 🛠️ Tech Stack
 
-\<div align="center">
+<div align="center">
 
-**Frontend**
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,laravel,mysql,git,github,vscode&theme=dark" alt="My Skills"/>
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,bootstrap\&theme=dark)" />
-
-**Backend**
-
-\<img src="[https://skillicons.dev/icons?i=php,laravel&theme=dark](https://skillicons.dev/icons?i=php,laravel\&theme=dark)" />
-
-**Database & Tools**
-
-\<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,figma&theme=dark](https://skillicons.dev/icons?i=mysql,git,github,vscode,figma\&theme=dark)" />
-
-\</div>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏨 Hotel Management System
+### 🎮 Player's Hub
+A football dashboard project designed to display football information, players, matches and leagues.
 
-Hotel management web application.
-
-**Stack:** PHP · MySQL · PDO · HTML · CSS · JavaScript
-
-[View Project →](https://github.com/mohamedarouhi13-cyber/Projet_Hotel)
-
-### 👟 Football E-commerce
-
-Online footwear shopping website.
-
-**Stack:** HTML · CSS · JavaScript
-
-[View Project →](https://github.com/mohamedarouhi13-cyber/777)
-
----
-
-## ⚙️ GitHub Actions Automation
-
-\<div align="center">
-
-### 3D Contributions Workflow
-
-\<img src="[https://img.shields.io/github/actions/workflow/status/mohamedarouhi13-cyber/mohamedarouhi13-cyber/profile-3d.yml?label=3D%20Contributions%20Workflow&logo=githubactions&style=for-the-badge](https://img.shields.io/github/actions/workflow/status/mohamedarouhi13-cyber/mohamedarouhi13-cyber/profile-3d.yml?label=3D%20Contributions%20Workflow\&logo=githubactions\&style=for-the-badge)" />
-
-\<br/>\<br/>
-
-Automated generation of my GitHub 3D contribution graph using **GitHub Actions**.
-
-[View Workflow](https://github.com/mohamedarouhi13-cyber/mohamedarouhi13-cyber/actions/workflows/profile-3d.yml)
-
-\</div>
+### 🤖 ObjectAI
+A React application that allows users to capture or upload an image of an object and discover information about it using AI recognition.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mohamedarouhi13-cyber&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mohamedarouhi13-cyber\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mohamedarouhi13-cyber&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedarouhi13-cyber&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedarouhi13-cyber\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedarouhi13-cyber&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
 
-\<br/>\<br/>
+  <br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=mohamedarouhi13-cyber&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mohamedarouhi13-cyber\&theme=tokyonight\&hide_border=true)" />
+  <img src="https://streak-stats.demolab.com?user=mohamedarouhi13-cyber&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
 
-\</div>
+</div>
 
 ---
 
-## 🌈 3D Contribution Activity
+## 🐍 Contribution Snake
 
-\<div align="center">
+<div align="center">
 
-\<img src="./profile-3d-contrib/profile-night-rainbow\.svg" width="100%" alt="Night Rainbow 3D Contributions" />
+  <img src="https://raw.githubusercontent.com/mohamedarouhi13-cyber/mohamedarouhi13-cyber/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
-\</div>
+</div>
+
+---
+
+## 🌌 3D Contribution Graph
+
+<div align="center">
+
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph"/>
+
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://www.linkedin.com/in/mohamed-arouhi-363072408/](https://www.linkedin.com/in/mohamed-arouhi-363072408/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Mohamed%20Arouhi-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Mohamed%20Arouhi-0A66C2?style=for-the-badge\&logo=linkedin)"/>
-\</a>
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 
-\<br/>\<br/>
+  <a href="https://github.com/mohamedarouhi13-cyber" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 
-**Thanks for visiting my GitHub profile!** ⭐
+</div>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1261A0,100:38BDF8&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:1261A0,100:38BDF8\&height=120\&section=footer)" width="100%" />
+---
 
-\</div>
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1261A0,100:38BDF8&height=120&section=footer" width="100%" alt="Footer"/>
+
+  **Thanks for visiting my profile! ⭐**
+
+</div>
