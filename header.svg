@@ -1,7 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="350" viewBox="0 0 1080 350" font-family="Arial, sans-serif" fill="#f1fffa">
-<defs><radialGradient id="bg" cx="82%" cy="48%" r="72%"><stop stop-color="#126266"/><stop offset=".5" stop-color="#093236"/><stop offset="1" stop-color="#06171c"/></radialGradient><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#70f6cd" opacity=".16"/></pattern></defs>
-<rect width="1080" height="350" rx="24" fill="url(#bg)"/><rect width="1080" height="350" rx="24" fill="url(#dots)"/>
-<style>@keyframes spin{to{transform:rotate(360deg)}}.orbit{transform-origin:860px 175px;animation:spin 50s linear infinite}@media(prefers-reduced-motion:reduce){.orbit{animation:none}}</style>
-<circle cx="62" cy="64" r="6" fill="#70f6cd"/><text x="82" y="70" font-size="18" letter-spacing="3" fill="#70f6cd">MOROCCO / WEB DEVELOPMENT</text>
-<text x="50" y="165" font-size="70" font-weight="700" letter-spacing="-2">Mohamed Arouhi<tspan fill="#70f6cd">.</tspan></text><text x="54" y="218" font-size="31">Full-Stack Web Developer</text><text x="55" y="270" font-family="Consolas,monospace" font-size="22" fill="#70f6cd">&gt; React.js · Laravel · APIs</text>
-<g class="orbit" fill="none" stroke-width="1.4" opacity=".75"><ellipse cx="860" cy="175" rx="132" ry="55" stroke="#eafff7"/><ellipse cx="860" cy="175" rx="132" ry="55" stroke="#70f6cd" transform="rotate(35 860 175)"/><ellipse cx="860" cy="175" rx="132" ry="55" stroke="#70f6cd" transform="rotate(70 860 175)"/><ellipse cx="860" cy="175" rx="132" ry="55" stroke="#eafff7" transform="rotate(105 860 175)"/><ellipse cx="860" cy="175" rx="132" ry="55" stroke="#70f6cd" transform="rotate(140 860 175)"/><ellipse cx="860" cy="175" rx="132" ry="55" stroke="#70f6cd" transform="rotate(175 860 175)"/></g><circle cx="860" cy="175" r="5" fill="#70f6cd"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030817"/><stop offset=".55" stop-color="#071633"/><stop offset="1" stop-color="#0a2452"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#1d4ed8" stop-opacity=".46"/><stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#60a5fa" stroke-opacity=".08" stroke-width="1"/></pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="frame"><rect x="0" y="0" width="1200" height="400" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="400" fill="url(#base)"/><rect width="1200" height="400" fill="url(#grid)"/>
+  <circle cx="1060" cy="55" r="330" fill="url(#aura)"/><circle cx="1050" cy="195" r="148" fill="none" stroke="#2563eb" stroke-opacity=".18" stroke-width="1"/>
+  <path d="M0 340C210 286 365 390 563 334s395-71 637 4v62H0z" fill="#0b1d3c" opacity=".68"/>
+  <path d="M56 62h38" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/><circle cx="104" cy="62" r="4" fill="#93c5fd"/>
+  <text x="116" y="68" font-size="15" font-weight="700" letter-spacing="3" fill="#93c5fd">MOROCCO  /  FULL-STACK DEVELOPER</text>
+  <text x="55" y="161" font-size="62" font-weight="700" letter-spacing="-2" fill="#f8fafc">Mohamed Arouhi<tspan fill="#60a5fa">.</tspan></text>
+  <text x="59" y="209" font-size="22" font-weight="600" letter-spacing="2.2" fill="#bfdbfe">BUILDING WEB EXPERIENCES</text>
+  <text x="59" y="260" font-family="Consolas, monospace" font-size="19" fill="#60a5fa">&gt; React.js  ·  Laravel  ·  APIs</text>
+  <rect x="59" y="296" width="214" height="38" rx="19" fill="#0b1d3c" stroke="#2563eb" stroke-opacity=".65"/>
+  <circle cx="80" cy="315" r="5" fill="#38bdf8" filter="url(#glow)"/><text x="96" y="321" font-size="13" font-weight="700" letter-spacing="1.5" fill="#dbeafe">OPEN TO BUILD &amp; LEARN</text>
+  <g class="orbit">
+    <ellipse cx="1045" cy="191" rx="164" ry="67" fill="none" stroke="#60a5fa" stroke-opacity=".42" stroke-width="1.5"/>
+    <ellipse cx="1045" cy="191" rx="164" ry="67" fill="none" stroke="#38bdf8" stroke-opacity=".5" stroke-width="1.5" transform="rotate(55 1045 191)"/>
+    <ellipse cx="1045" cy="191" rx="164" ry="67" fill="none" stroke="#93c5fd" stroke-opacity=".35" stroke-width="1.5" transform="rotate(110 1045 191)"/>
+    <circle cx="1208" cy="191" r="5" fill="#93c5fd" filter="url(#glow)"/>
+  </g>
+  <g>
+    <rect x="705" y="73" width="420" height="252" rx="18" fill="#071225" fill-opacity=".93" stroke="#3b82f6" stroke-opacity=".65"/>
+    <path d="M705 116h420" stroke="#1e3a6d"/><circle cx="732" cy="95" r="5" fill="#38bdf8"/><circle cx="750" cy="95" r="5" fill="#2563eb"/><circle cx="768" cy="95" r="5" fill="#1d4ed8"/>
+    <text x="1095" y="101" text-anchor="end" font-size="12" letter-spacing="1.4" fill="#64748b">PROFILE.JS</text>
+    <text x="735" y="153" font-family="Consolas, monospace" font-size="15" fill="#64748b">01</text><text x="768" y="153" font-family="Consolas, monospace" font-size="15" fill="#93c5fd">const</text><text x="818" y="153" font-family="Consolas, monospace" font-size="15" fill="#e2e8f0">developer = {</text>
+    <text x="735" y="185" font-family="Consolas, monospace" font-size="15" fill="#64748b">02</text><text x="787" y="185" font-family="Consolas, monospace" font-size="15" fill="#60a5fa">name:</text><text x="844" y="185" font-family="Consolas, monospace" font-size="15" fill="#bfdbfe"> "Mohamed",</text>
+    <text x="735" y="217" font-family="Consolas, monospace" font-size="15" fill="#64748b">03</text><text x="787" y="217" font-family="Consolas, monospace" font-size="15" fill="#60a5fa">stack:</text><text x="852" y="217" font-family="Consolas, monospace" font-size="15" fill="#bfdbfe"> ["React", "Laravel"],</text>
+    <text x="735" y="249" font-family="Consolas, monospace" font-size="15" fill="#64748b">04</text><text x="787" y="249" font-family="Consolas, monospace" font-size="15" fill="#60a5fa">location:</text><text x="878" y="249" font-family="Consolas, monospace" font-size="15" fill="#bfdbfe"> "Morocco"</text>
+    <text x="735" y="281" font-family="Consolas, monospace" font-size="15" fill="#64748b">05</text><text x="768" y="281" font-family="Consolas, monospace" font-size="15" fill="#e2e8f0">};</text><text x="805" y="281" font-family="Consolas, monospace" font-size="15" fill="#93c5fd"> developer.build();</text>
+    <rect x="1041" y="266" width="8" height="20" rx="2" fill="#38bdf8" class="cursor"/>
+  </g>
+</g>
+<style>
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes pulse{50%{opacity:.55}}
+  .orbit{transform-origin:1045px 191px;animation:spin 42s linear infinite}
+  .cursor{animation:blink 1.1s steps(2,start) infinite}
+  @media(prefers-reduced-motion:reduce){.orbit,.cursor{animation:none}}
+</style>
+</svg>
