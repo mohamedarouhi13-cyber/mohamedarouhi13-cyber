@@ -1,68 +1,69 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,50:1261A0,100:38BDF8&text=MOHAMED%20AROUHI&fontColor=FFFFFF&fontSize=45&fontAlignY=45&desc=Full-Stack%20Web%20Developer&descAlignY=65&animation=fadeIn" width="100%" alt="Mohamed Arouhi banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0B1220,100:123B46&text=MOHAMED%20AROUHI&fontColor=F8FAFC&fontSize=44&fontAlignY=42&desc=FULL-STACK%20WEB%20DEVELOPER%20%E2%80%A2%20MOROCCO&descAlignY=68&descSize=15" width="100%" alt="Mohamed Arouhi — Full-Stack Web Developer"/>
 
-### Hi, I'm Mohamed Arouhi 👋
+### Building practical web experiences with React and Laravel
 
-Full-stack web developer from Morocco, building web projects and growing my skills in React and Laravel.
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=React.js+%7C+Laravel;Building+useful+web+projects;Always+learning+and+improving" alt="A short introduction"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-arouhi-363072408/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mohamedarouhi13-cyber)
 
 </div>
 
 ---
 
-## About Me
+<table>
+<tr>
+<td width="55%" valign="top">
 
-- 🎓 Technicien Spécialisé en Développement Digital — OFPPT
-- 💻 Interested in full-stack web development
-- 🌱 Improving my skills in React.js, Laravel, and APIs
-- 🚀 Building personal projects and learning by doing
-- 📍 Morocco
+### A little about me
 
-## Tech Stack
+🎓 **Technicien Spécialisé en Développement Digital** — OFPPT  
+📍 **Morocco**  
+💻 Focused on **full-stack web development**  
+🌱 Currently growing my skills in **React.js, Laravel, and APIs**
 
-<div align="center">
+</td>
+<td width="45%" valign="top">
+
+### Current toolkit
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,php,laravel,mysql,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, React, PHP, Laravel, MySQL, Git, GitHub, and VS Code"/>
 
-</div>
+</td>
+</tr>
+</table>
 
-## Featured Projects
+## Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🎮 Player's Hub
-A football dashboard for exploring information about players, matches, and leagues.
+A football dashboard for exploring **players, matches, and leagues**.
+
+</td>
+<td width="50%" valign="top">
 
 ### 🤖 ObjectAI
-A React app for uploading or capturing an image of an object and exploring AI-generated information about it.
+A React app that uses an image to help identify an object and discover more about it.
 
-## GitHub Stats
+</td>
+</tr>
+</table>
+
+## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mohamedarouhi13-cyber&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedarouhi13-cyber&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most-used languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=mohamedarouhi13-cyber&show_icons=true&hide_border=true&bg_color=0B1220&title_color=5EEAD4&text_color=CBD5E1&icon_color=5EEAD4" height="165" alt="GitHub statistics"/>
 
 </div>
 
-## Connect
+---
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/mohamed-arouhi-363072408">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
-</a>
-<a href="https://github.com/mohamedarouhi13-cyber">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/>
-</a>
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1261A0,100:38BDF8&height=120&section=footer" width="100%" alt="Blue footer banner"/>
-
-**Thanks for visiting my profile! ⭐**
+*Thanks for visiting. Feel free to explore my repositories.*
 
 </div>
