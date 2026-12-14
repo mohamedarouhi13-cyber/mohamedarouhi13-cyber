@@ -20,6 +20,22 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - name: Check out profile
+        uses: actions/checkout@v7
+
+      - name: Generate blue activity summary card
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: mohamedarouhi13-cyber
+          THEME: github_dark
+          ANIMATION: rise
+          AUTO_PUSH: false
+
+      - name: Add activity card to published assets
+        run: cp profile-summary-card-output/github_dark/0-profile-details.svg dist/activity-summary.svg
+
       - name: Generate light and dark animations
         uses: Platane/snk@v3
         with:
