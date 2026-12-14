@@ -49,12 +49,6 @@ I'm Mohamed, a full-stack web developer from Morocco and a **Technicien Spécial
   </tr>
 </table>
 
-## Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedarouhi13-cyber&bg_color=050b1e&color=dbeafe&line=38bdf8&point=93c5fd&area=true&area_color=1d4ed8&hide_border=true" width="100%" alt="GitHub contribution activity"/>
-</p>
-
 ## Contribution Snake
 
 <p align="center">
