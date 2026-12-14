@@ -34,7 +34,9 @@ jobs:
           AUTO_PUSH: false
 
       - name: Add activity card to published assets
-        run: cp profile-summary-card-output/github_dark/0-profile-details.svg dist/activity-summary.svg
+        run: |
+          mkdir -p dist
+          cp profile-summary-card-output/github_dark/0-profile-details.svg dist/activity-summary.svg
 
       - name: Generate light and dark animations
         uses: Platane/snk@v3
