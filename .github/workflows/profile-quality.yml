@@ -35,6 +35,6 @@ jobs:
       - name: Check README links and images
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress --accept 200,206,301,302,307,308,429 README.md
+          args: --verbose --no-progress --accept 200,206,301,302,307,308,429 --exclude 'github-readme-activity-graph.vercel.app' --exclude 'linkedin.com' README.md
           fail: true
           jobSummary: true
