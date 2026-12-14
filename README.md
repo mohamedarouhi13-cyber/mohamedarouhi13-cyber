@@ -9,6 +9,10 @@
   I turn ideas into web apps — from the interface to the data behind it.
 </p>
 
+<p align="center">
+  <a href="https://github.com/mohamedarouhi13-cyber/mohamedarouhi13-cyber/actions/workflows/profile-quality.yml"><img src="https://github.com/mohamedarouhi13-cyber/mohamedarouhi13-cyber/actions/workflows/profile-quality.yml/badge.svg" alt="Profile link and asset checks"/></a>
+</p>
+
 ## About
 
 I'm Mohamed, a full-stack web developer from Morocco and a **Technicien Spécialisé en Développement Digital** graduate from OFPPT. I'm focused on building practical web experiences and growing my skills through hands-on projects.
