@@ -49,6 +49,12 @@ I'm Mohamed, a full-stack web developer from Morocco and a **Technicien Spécial
   </tr>
 </table>
 
+## Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mohamedarouhi13-cyber/mohamedarouhi13-cyber/output/activity-summary.svg" width="100%" alt="GitHub activity summary"/>
+</p>
+
 ## Contribution Snake
 
 <p align="center">
