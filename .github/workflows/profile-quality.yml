@@ -1,0 +1,40 @@
+name: Profile Quality Check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "*.svg"
+      - ".github/workflows/profile-quality.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "*.svg"
+      - ".github/workflows/profile-quality.yml"
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check-profile-links:
+    name: Check profile links and assets
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@v7
+
+      - name: Check README links and images
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress --accept 200,206,301,302,307,308,429 README.md
+          fail: true
+          jobSummary: true
