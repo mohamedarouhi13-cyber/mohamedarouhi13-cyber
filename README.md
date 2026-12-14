@@ -54,3 +54,13 @@ I'm Mohamed, a full-stack web developer from Morocco and a **Technicien Spécial
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedarouhi13-cyber&bg_color=050b1e&color=dbeafe&line=38bdf8&point=93c5fd&area=true&area_color=1d4ed8&hide_border=true" width="100%" alt="GitHub contribution activity"/>
 </p>
+
+## Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamedarouhi13-cyber/mohamedarouhi13-cyber/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohamedarouhi13-cyber/mohamedarouhi13-cyber/output/github-snake.svg"/>
+    <img alt="Animated GitHub contribution graph" src="https://raw.githubusercontent.com/mohamedarouhi13-cyber/mohamedarouhi13-cyber/output/github-snake.svg" width="100%"/>
+  </picture>
+</p>
